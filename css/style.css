@@ -1,0 +1,190 @@
+body {
+    background-color: rgba(196, 196, 90, 0.185);
+}
+
+.photo {
+    border-radius: 50%;
+    width: 150px;
+    height: 150px;
+    margin: auto;
+}
+
+.card {
+    text-align: center;
+
+}
+
+.ig {
+    height: 100px;
+}
+
+.container {
+    margin: auto
+}
+
+.w-25 p-2 round_circle {
+    margin: auto;
+
+}
+
+.btn {
+    margin: auto;
+    background-color: black;
+    color: aliceblue;
+
+}
+
+.card-body {
+    /* background-color:rgba(128, 128, 128, 0.24); */
+    /* border: none; */
+
+}
+
+.card {
+    background-color: transparent;
+    border-radius: 5px black solid;
+    padding-top: 10px;
+}
+
+.eftar-ord {
+    border-radius: 80px;
+    width: 50px;
+
+}
+
+.card m-auto {
+    margin: auto;
+
+}
+
+.background {
+    background-color: rgba(165, 42, 42, 0.479);
+}
+
+.ig {
+    width: 150px;
+    height: 150px;
+    margin: auto;
+}
+
+.image {
+    width: 90px;
+    border-radius: 50%;
+}
+
+.btn-order {
+
+    background-color: black;
+    color: antiquewhite;
+    margin: auto;
+
+}
+
+.btn-order:hover {
+    background-color: rgba(196, 196, 90, 0.185);
+    color: blue;
+    border: none;
+    outline: none;
+}
+
+.data {
+    margin-top: 50px;
+    margin-left: 40%;
+}
+
+.name {
+    margin-top: 50px;
+    margin-left: 30%;
+    font-size: 30px;
+
+
+}
+
+input {
+    padding: 10px 20% 10px 20%;
+    border-radius: 20px;
+    border: none;
+}
+
+input:hover {
+    background-color: rgba(57, 192, 30, 0.185);
+    cursor: grab;
+
+}
+
+
+
+.b-img {
+
+    border-radius: 80px;
+    width: 100px;
+    height: 100px;
+    border-radius: 50%;
+    margin: auto;
+
+}
+
+.main {
+
+    padding-top: 80px;
+    padding-left: 50px;
+
+}
+
+.sb-btn {
+    margin-top: 50px;
+    background-color: black;
+    color: antiquewhite;
+
+}
+
+.sb-btn:hover {
+
+    background-color: rgba(196, 196, 90, 0.185);
+    color: blue;
+    border: none;
+    outline: none;
+
+}
+
+.border {
+    border: 10px black solid;
+
+
+}
+
+.rounded_circle {
+    width: 100px;
+    border-radius: 50%;
+    
+
+}
+
+
+
+@media screen and (max-width:767px) {
+    body {
+        background-color: rgba(163, 163, 236, 0.856);
+    }
+
+    .media {
+        display: flex column;
+        padding: 30%;
+        margin: 30%;
+
+    }
+}
+
+
+.suh-bor {
+    border: 1px black solid;
+    /* border-radius: 5% black solid; */
+}
+
+/* small screen */
+/* @media (min-width:768px) and(max-width:991px){
+body{
+    background-color: rgba(163, 163, 236, 0.856);
+}
+
+} */
